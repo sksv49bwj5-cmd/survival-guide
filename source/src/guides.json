@@ -1,0 +1,437 @@
+{
+"cats": [
+ {"id":"grid","name":"Grid down"},
+ {"id":"water","name":"Water"},
+ {"id":"food","name":"Food"},
+ {"id":"fire","name":"Fire & heat"},
+ {"id":"shelter","name":"Shelter"},
+ {"id":"aid","name":"First aid"},
+ {"id":"nav","name":"Navigation"},
+ {"id":"signal","name":"Signaling & rescue"},
+ {"id":"wx","name":"Weather & disasters"},
+ {"id":"sec","name":"Security & sanitation"}
+],
+"guides": [
+ {"id":"grid-first24","cat":"grid","title":"Power out: the first 24 hours",
+  "need":["Flashlights or headlamps","Spare batteries","Battery or hand-crank radio","Charged power bank","Cooler and ice"],
+  "steps":[
+   "Check whether it is just your home: look at neighbors' lights and your breaker panel.",
+   "Report the outage to your utility (number on your bill) and check for updates by radio or phone.",
+   "Use flashlights, not candles, when possible. Candles are a leading cause of fires during outages.",
+   "Keep the refrigerator and freezer doors closed. An unopened fridge keeps food cold about 4 hours; a full freezer about 48 hours (24 if half full).",
+   "Unplug sensitive electronics and appliances to avoid damage from a power surge when power returns. Leave one lamp switched on so you know when it is back.",
+   "Save phone battery: lower screen brightness, turn on low-power mode, close apps, and send texts instead of calls.",
+   "Fill containers and the bathtub with water if you are on a well pump or if water pressure may fail.",
+   "Check on neighbors, especially older adults, young children and anyone who relies on medical equipment.",
+   "Dress in layers in cold weather; in heat, stay in the lowest, shadiest room and drink water."
+  ],
+  "warn":["Never run a generator, grill, camp stove or charcoal indoors, in a garage, or near windows. Carbon monoxide (CO) kills without warning.","Treat downed power lines as live. Stay at least 35 feet away and call 911."]},
+
+ {"id":"grid-week","cat":"grid","title":"Grid down: days 2 to 14",
+  "need":["Stored water (1 gallon per person per day)","Non-perishable food","Manual can opener","Cooking method for outdoors","Trash bags and sanitation supplies","Cash in small bills"],
+  "steps":[
+   "Never ration drinking water unless officials tell you to. Drink what you need today and look for more for tomorrow. Cut water used for washing and cleaning.",
+   "Eat perishable food first, then freezer food (if still at 40°F or below or with ice crystals), then shelf-stable food.",
+   "Cook outdoors only, at least 20 feet from doors, windows and vents.",
+   "Set up a sanitation plan if toilets do not flush (see the Sanitation guide).",
+   "Keep a routine: set times for meals, checks, sleep and a daily radio update.",
+   "Use cash. Card readers and ATMs stop working without power and networks.",
+   "Pick one warm room in winter (or coolest room in summer) and keep the family there to save fuel.",
+   "Keep a written log: water and food used, fuel left, medicine doses, and news heard.",
+   "Agree on a meeting place and an out-of-area contact in case the family is separated."
+  ],
+  "warn":["Do not use a gas oven or stove to heat your home.","Fuel stored in the home must be in approved containers, away from living areas and flames."]},
+
+ {"id":"grid-heat","cat":"grid","title":"Staying warm without power",
+  "need":["Sleeping bags or extra blankets for each person","Warm hats, gloves, wool socks","Battery-powered CO alarm","Indoor-safe heater (only if rated for indoor use) and fuel"],
+  "steps":[
+   "Choose one small interior room with few windows. Close off other rooms.",
+   "Cover windows with blankets, towels or plastic; block drafts under doors.",
+   "Wear layers: a base layer that wicks sweat, an insulating middle layer, and a windproof outer layer. Wear a hat.",
+   "Put everyone in the same room; body heat adds up. Sleep together under shared blankets if needed.",
+   "Eat regular meals and drink warm, non-alcoholic fluids. Digestion produces body heat.",
+   "Use a fireplace or wood stove only if it is properly installed and the chimney is clean. Open the damper first.",
+   "If using an indoor-rated kerosene or propane heater, follow its label exactly, give it ventilation, and keep it 3 feet from anything that can burn.",
+   "Prevent frozen pipes: let faucets drip and open cabinet doors under sinks.",
+   "Watch for hypothermia and frostbite (see First aid). Go to a warming center if you cannot stay warm."
+  ],
+  "warn":["Have a working battery CO alarm in any room with a fuel-burning heater. Symptoms of CO poisoning: headache, dizziness, weakness, upset stomach, vomiting, chest pain and confusion. Get everyone into fresh air and call 911.","Never use a charcoal grill, camp stove or generator indoors to heat."]},
+
+ {"id":"grid-cool","cat":"grid","title":"Staying cool without power",
+  "need":["Water","Battery fans","Spray bottle","Light, loose clothing"],
+  "steps":[
+   "Stay on the lowest floor, out of the sun. Close blinds on sunny windows during the day.",
+   "Open windows at night when it is cooler outside, if it is safe to do so.",
+   "Drink water regularly even if not thirsty. Avoid alcohol and very sugary drinks.",
+   "Cool the body: wet cloths on neck, wrists and armpits; cool showers or sponge baths; fan over damp skin.",
+   "Do heavy work only in the early morning or evening.",
+   "Check on older adults, babies, and anyone ill at least twice a day.",
+   "Know the signs of heat exhaustion and heat stroke (see First aid)."
+  ],
+  "warn":["Never leave a person or pet in a parked car.","Heat stroke is a 911 emergency."]},
+
+ {"id":"grid-gen","cat":"grid","title":"Generator safety",
+  "need":["Generator and fuel","Heavy-duty outdoor extension cords","Battery CO alarms","Fire extinguisher"],
+  "steps":[
+   "Run the generator outdoors only, at least 20 feet from the house, with the exhaust pointed away from doors, windows and vents.",
+   "Never run it in a garage, basement, crawl space or shed, even with the door open.",
+   "Plug appliances into the generator with heavy-duty, outdoor-rated cords, or use a transfer switch installed by a licensed electrician.",
+   "Never plug a generator into a wall outlet (backfeeding). It can kill utility workers and neighbors.",
+   "Turn the generator off and let it cool before refueling. Fuel spilled on hot parts can ignite.",
+   "Keep it dry. Run it on a dry surface under an open, canopy-like cover, never in rain or standing water.",
+   "Do not exceed its rated wattage. Prioritize: refrigerator, medical devices, a few lights, phone charging.",
+   "Store fuel outside the living area in approved containers. Add fuel stabilizer for long storage."
+  ],
+  "warn":["If anyone feels sick, dizzy or weak while a generator is running, get to fresh air right away and call 911. CO can kill in minutes."]},
+
+ {"id":"grid-comms","cat":"grid","title":"Communication when networks fail",
+  "need":["Battery or hand-crank radio (NOAA Weather Radio if in the US)","Power bank and charging cables","Paper list of phone numbers","Whistle","Two-way radios (FRS/GMRS)"],
+  "steps":[
+   "Write down key phone numbers on paper. Phones die.",
+   "Choose an out-of-area contact. Long-distance calls and texts often get through when local lines are jammed.",
+   "Text instead of calling. Texts use less battery and network capacity.",
+   "Listen to local AM/FM or NOAA Weather Radio for official instructions.",
+   "Set times to turn on two-way radios (for example on the hour) to save batteries.",
+   "Charge phones from a car only with the car running outdoors, not in a closed garage.",
+   "Leave a written note at home saying where you went and when, if you must leave."
+  ],
+  "warn":["911 may be overloaded. Keep trying, and text 911 if your area supports it."]},
+
+ {"id":"grid-med","cat":"grid","title":"Medicines and medical devices",
+  "need":["At least a 7-day supply of prescriptions (more if possible)","Cooler and ice packs","Written list of medicines and doses","Backup power for medical devices"],
+  "steps":[
+   "Make a list of each person's medicines, doses, allergies, and doctors. Keep it with your kit.",
+   "Ask your doctor or pharmacist how long each medicine lasts without refrigeration. Many insulins can be kept at room temperature (59–86°F) for up to 28 days, but check your product's label.",
+   "Keep refrigerated medicines in a closed cooler with ice packs. Do not let them freeze.",
+   "If you use oxygen, a CPAP, dialysis or other powered equipment, contact your utility and provider now to register and plan backup power.",
+   "Contact your doctor or pharmacist if a medicine was exposed to heat or freezing; some must be replaced.",
+   "Go to a hospital or shelter early if you depend on electricity for medical equipment."
+  ],
+  "warn":["Do not use insulin that looks cloudy when it should be clear, or that has clumps."]},
+
+ {"id":"water-store","cat":"water","title":"Storing water",
+  "need":["Food-grade containers or sealed commercial bottled water","Unscented household bleach","Labels and a marker"],
+  "steps":[
+   "Store at least 1 gallon per person per day. For 4 people for 2 weeks that is 56 gallons.",
+   "Store more for hot climates, pregnant or nursing women, sick people and pets.",
+   "Commercial bottled water: keep it sealed and in a cool, dark place. Observe the expiration or 'best by' date.",
+   "Home-filled water: use food-grade containers. Clean them with soap and water, rinse, sanitize with 1 teaspoon of unscented bleach per quart of water, then rinse.",
+   "Fill with tap water. Label with the date. Replace home-filled water every 6 months.",
+   "Hidden water in your home: water heater tank, ice cubes, and pipes (open the highest faucet, then drain from the lowest)."
+  ],
+  "warn":["Do not use milk jugs or containers that held anything other than food or drink.","Do not drink water from toilet bowls, waterbeds, radiators or swimming pools."]},
+
+ {"id":"water-purify","cat":"water","title":"Making water safe to drink",
+  "need":["Pot and heat source","Unscented bleach (6% or 8.25% sodium hypochlorite)","Clean cloth or coffee filter","Eye dropper","Water filter (optional)"],
+  "steps":[
+   "If water is cloudy, let it settle, then pour it through a clean cloth, paper towel or coffee filter.",
+   "Boiling is the best method: bring to a rolling boil for 1 minute. Above 6,500 feet, boil for 3 minutes. Let it cool.",
+   "Bleach (if you cannot boil): use unscented bleach that is 6% or 8.25%. Per gallon of clear water, add 8 drops of 6% bleach or 6 drops of 8.25% bleach. Double it for cloudy water.",
+   "Stir and let the bleach-treated water stand for 30 minutes. It should have a slight chlorine smell. If not, repeat the dose and wait 15 more minutes.",
+   "A portable filter removes many germs but usually not viruses. Follow it with boiling or bleach when possible.",
+   "Store treated water in clean, covered containers."
+  ],
+  "warn":["Boiling and bleach do not remove fuel, chemicals or toxins. Do not use water that smells like fuel or chemicals.","Do not use scented, color-safe or splashless bleach."]},
+
+ {"id":"water-find","cat":"water","title":"Finding water outdoors",
+  "need":["Container","Filter or cloth","Means to boil or disinfect"],
+  "steps":[
+   "Look for moving water: streams and springs are better than still ponds.",
+   "Follow terrain downhill, green vegetation, insect swarms and animal trails toward water.",
+   "Collect rain with tarps, ponchos or containers. Rainwater is usually the cleanest source.",
+   "Collect morning dew by wiping grass with a cloth and wringing it out.",
+   "Treat all natural water before drinking: filter, then boil or disinfect.",
+   "Rest in the shade during heat to reduce how much water you lose."
+  ],
+  "warn":["Do not eat snow without melting it; it lowers body temperature.","Never drink seawater or urine."]},
+
+ {"id":"food-store","cat":"food","title":"Emergency food supply",
+  "need":["Ready-to-eat canned foods","Dry foods (rice, oats, pasta, beans)","Peanut butter, nuts, crackers, granola bars","Manual can opener","Baby food or formula and pet food if needed"],
+  "steps":[
+   "Store at least a 2-week supply per person if possible. Choose foods your family already eats.",
+   "Pick foods that need no refrigeration and little water or cooking.",
+   "Include high-energy foods: peanut butter, nuts, trail mix, protein bars.",
+   "Store in a cool, dry, dark place, in sealed containers to keep out pests.",
+   "Rotate: use the oldest first and replace it. Check dates every 6 months.",
+   "Plan for special diets, allergies, babies and pets."
+  ],
+  "warn":["Salty foods increase thirst. Balance them with enough water.","Throw out cans that are bulging, leaking, rusted or deeply dented."]},
+
+ {"id":"food-safety","cat":"food","title":"Food safety without a refrigerator",
+  "need":["Appliance thermometer","Cooler and ice"],
+  "steps":[
+   "Keep the fridge and freezer closed. Fridge: about 4 hours of safe cold. Full freezer: about 48 hours; half full: about 24 hours.",
+   "After 4 hours without power, move meat, dairy, eggs and leftovers into a cooler with ice.",
+   "Throw out perishable food (meat, poultry, fish, eggs, milk, leftovers) that has been above 40°F for 2 hours or more.",
+   "Frozen food that still has ice crystals or is at 40°F or below can be refrozen or cooked.",
+   "Never taste food to decide whether it is safe.",
+   "When in doubt, throw it out."
+  ],
+  "warn":["Food that has touched floodwater must be thrown out unless it is in sealed, undamaged commercial cans (clean and sanitize the cans first)."]},
+
+ {"id":"food-cook","cat":"food","title":"Cooking without power",
+  "need":["Camp stove, grill or fire pit (outdoors only)","Fuel","Matches or lighter","Pot and utensils"],
+  "steps":[
+   "Cook outdoors only, at least 20 feet from doors, windows and vents.",
+   "Canned foods can be eaten without heating. Heat them in a pot, not in the unopened can.",
+   "Use one-pot meals to save fuel and water.",
+   "Soak beans and rice before cooking to cut fuel use.",
+   "Keep a fire extinguisher or bucket of water nearby.",
+   "Wash hands with treated water and soap, or use hand sanitizer, before preparing food."
+  ],
+  "warn":["Never use a grill, camp stove or charcoal indoors or in a garage."]},
+
+ {"id":"food-wild","cat":"food","title":"Food in the wild",
+  "need":["Field guide for your area","Fishing line and hooks"],
+  "steps":[
+   "Water and shelter come before food. A person can survive about 3 weeks without food.",
+   "Eat only plants you can identify with certainty. Many deadly plants look like edible ones.",
+   "Fish, insects (cooked) and small game are safer protein sources than unknown plants.",
+   "Cook all meat, fish and insects thoroughly.",
+   "Save energy: rest and avoid sweating when food is short."
+  ],
+  "warn":["Do not eat wild mushrooms unless you are an expert. A few bites of some species can kill.","Avoid plants with milky sap, umbrella-shaped flower clusters, or bitter or almond smell if you cannot identify them."]},
+
+ {"id":"fire-start","cat":"fire","title":"Building a fire",
+  "need":["Lighter, waterproof matches or ferro rod","Tinder (dry grass, cotton balls with petroleum jelly, birch bark)","Kindling (pencil-thin dry sticks)","Fuel wood (wrist-thick and larger)"],
+  "steps":[
+   "Choose a spot sheltered from wind, away from tents, trees and overhanging branches. Clear to bare soil and ring it with rocks if possible.",
+   "Gather everything before lighting: a double handful of tinder, two handfuls of kindling, and an armload of fuel.",
+   "Make a small pile of tinder. Lean kindling over it like a teepee, leaving a gap on the wind side.",
+   "Light the tinder from the wind side. Blow gently at the base.",
+   "Add larger kindling as it catches, then fuel wood. Do not smother it.",
+   "Use dead, dry wood that snaps. Look under trees and on standing dead branches for drier wood.",
+   "Put it out fully: drown with water, stir, drown again until cold to the touch."
+  ],
+  "warn":["Check local fire bans. Never leave a fire unattended."]},
+
+ {"id":"shelter-home","cat":"shelter","title":"Shelter in place",
+  "need":["Plastic sheeting and duct tape","Food and water","Radio","First aid kit"],
+  "steps":[
+   "Go inside and stay inside when told to shelter in place.",
+   "Bring pets inside. Close and lock all windows and doors.",
+   "For outside air hazards (chemical release): turn off fans, heating and air conditioning, close the fireplace damper.",
+   "Go to an interior room with few windows, above ground level for chemical hazards.",
+   "Seal gaps around doors, windows and vents with plastic sheeting and duct tape if officials advise it.",
+   "Listen to the radio and stay until officials say it is safe."
+  ],
+  "warn":["For a tornado, go to the lowest floor instead (see Weather & disasters)."]},
+
+ {"id":"shelter-out","cat":"shelter","title":"Emergency shelter outdoors",
+  "need":["Tarp or emergency blanket","Cord (paracord)","Knife"],
+  "steps":[
+   "In cold, wind or rain, shelter comes first. A person can die in about 3 hours exposed to harsh weather.",
+   "Pick a spot: high and dry, out of the wind, away from dead trees and flood paths.",
+   "Insulate from the ground first: a thick layer of leaves, pine boughs or packs under you. The ground pulls heat away fast.",
+   "Tarp lean-to: tie a line between two trees, drape the tarp over, stake the low side toward the wind.",
+   "Debris hut: a ridge pole on a stump, branches along both sides, then a thick layer of leaves (at least 2 feet).",
+   "Keep it small. A smaller space is easier to keep warm.",
+   "Stay dry. Wet clothes lose much of their insulation."
+  ],
+  "warn":["Never build a fire inside a closed shelter."]},
+
+ {"id":"aid-bleed","cat":"aid","title":"Severe bleeding",
+  "need":["Gloves","Gauze or clean cloth","Tourniquet"],
+  "steps":[
+   "Call 911 (or have someone else call).",
+   "Protect yourself with gloves if available.",
+   "Find the source and apply firm, direct pressure with gauze or cloth. Push hard.",
+   "If blood soaks through, add more cloth on top. Do not remove the first layer.",
+   "For a deep wound, pack gauze into it and keep pressing.",
+   "For life-threatening bleeding on an arm or leg that pressure cannot stop, apply a tourniquet 2–3 inches above the wound (not on a joint). Tighten until bleeding stops. Note the time.",
+   "Keep the person warm and lying down until help arrives."
+  ],
+  "warn":["Do not remove a tourniquet once applied. Medical staff will do that."]},
+
+ {"id":"aid-cpr","cat":"aid","title":"CPR (adult, hands-only)",
+  "need":["Nothing"],
+  "steps":[
+   "Check the scene is safe. Tap the person and shout. If no response and not breathing normally, call 911 and get an AED if one is nearby.",
+   "Place the heel of one hand in the center of the chest, other hand on top.",
+   "Push hard and fast: at least 2 inches deep, 100–120 pushes per minute (the beat of 'Stayin' Alive').",
+   "Let the chest come all the way back up between pushes.",
+   "Do not stop except to use an AED or when help takes over.",
+   "If you are trained, give 2 rescue breaths after every 30 compressions."
+  ],
+  "warn":["For children and infants, training is strongly advised. Take a CPR class."]},
+
+ {"id":"aid-burn","cat":"aid","title":"Burns",
+  "need":["Cool clean water","Sterile non-stick dressing"],
+  "steps":[
+   "Stop the burning: remove the person from the source.",
+   "Cool the burn under cool (not cold) running water for at least 10 minutes.",
+   "Remove rings and tight items before swelling starts.",
+   "Cover loosely with a clean, non-stick dressing or plastic wrap.",
+   "Get medical help for burns larger than the palm, on the face, hands, feet, groin or joints, or burns that look white, leathery or charred."
+  ],
+  "warn":["Do not use ice, butter or ointments on serious burns. Do not pop blisters."]},
+
+ {"id":"aid-cold","cat":"aid","title":"Hypothermia and frostbite",
+  "need":["Dry clothes and blankets","Warm drinks"],
+  "steps":[
+   "Hypothermia signs: shivering, exhaustion, confusion, fumbling hands, slurred speech, drowsiness. Babies: bright red, cold skin, very low energy.",
+   "Get the person into a warm place. Remove wet clothing.",
+   "Warm the center of the body first (chest, neck, head and groin) with dry blankets, layers or skin-to-skin contact.",
+   "Give warm, sweet, non-alcoholic drinks only if the person is awake and can swallow.",
+   "Frostbite signs: numb skin that is white, grayish-yellow, or waxy and firm.",
+   "For frostbite: get to a warm place, soak the area in warm (not hot) water, and do not rub it. Do not walk on frostbitten feet if avoidable.",
+   "Get medical help. Hypothermia with confusion or unconsciousness is a 911 emergency."
+  ],
+  "warn":["Do not re-warm frostbitten skin if it might freeze again.","No alcohol: it makes the body lose heat faster."]},
+
+ {"id":"aid-heat","cat":"aid","title":"Heat exhaustion and heat stroke",
+  "need":["Water","Cool cloths","Shade"],
+  "steps":[
+   "Heat exhaustion: heavy sweating, cold pale clammy skin, fast weak pulse, nausea, cramps, tiredness, dizziness, headache, fainting.",
+   "For heat exhaustion: move to a cool place, loosen clothes, apply cool wet cloths, sip water. Get help if vomiting, symptoms worsen, or last more than 1 hour.",
+   "Heat stroke: body temperature 103°F or higher; hot, red, dry or damp skin; fast strong pulse; headache; confusion; passing out.",
+   "For heat stroke: call 911. Move the person somewhere cooler and lower their temperature with cool cloths or a cool bath.",
+   "Do not give a person with heat stroke anything to drink."
+  ],
+  "warn":["Heat stroke can kill. It is a medical emergency."]},
+
+ {"id":"aid-shock","cat":"aid","title":"Shock, choking and fractures",
+  "need":["Blanket","Splint materials (boards, rolled magazines)","Cloth strips"],
+  "steps":[
+   "Shock signs: pale, cool, clammy skin; fast breathing and pulse; weakness; confusion. Call 911, lay the person flat, keep them warm, and give nothing to eat or drink.",
+   "Choking adult who cannot speak, cough or breathe: stand behind them, fist just above the navel, and give quick upward thrusts (abdominal thrusts) until the object comes out. Call 911.",
+   "Fracture: do not straighten the limb. Splint it as found, padding it and immobilizing the joints above and below the break.",
+   "Check fingers or toes after splinting for color, warmth and feeling. Loosen if they turn pale, blue or numb.",
+   "Do not move someone with a possible head, neck or back injury unless they are in danger."
+  ],
+  "warn":["For infants who are choking, use back blows and chest thrusts, not abdominal thrusts. Take a first aid class."]},
+
+ {"id":"nav-basic","cat":"nav","title":"Finding direction without GPS",
+  "need":["Map and compass","Watch"],
+  "steps":[
+   "If lost, STOP: Stop, Think, Observe, Plan. Staying put often makes rescue easier.",
+   "The sun rises roughly in the east and sets roughly in the west.",
+   "Shadow stick: push a stick upright into the ground and mark the tip of its shadow. Wait 15 minutes and mark the new tip. A line from the first mark to the second points roughly east.",
+   "North Star (Northern Hemisphere): find the Big Dipper. The two stars at the end of its 'cup' point to Polaris, which is almost exactly north.",
+   "Compass: hold it flat, away from metal and electronics. The red needle points to magnetic north.",
+   "Follow water downstream; it often leads to roads and towns.",
+   "Leave markers (rock piles, broken branches) to show where you went."
+  ],
+  "warn":["Moss growing on one side of a tree is not a reliable direction finder."]},
+
+ {"id":"signal-rescue","cat":"signal","title":"Signaling for rescue",
+  "need":["Whistle","Signal mirror","Bright cloth","Flashlight"],
+  "steps":[
+   "Three of anything means distress: 3 whistle blasts, 3 fires in a triangle, 3 flashes of light.",
+   "SOS in Morse code: 3 short, 3 long, 3 short (· · · — — — · · ·).",
+   "Whistle: carries much farther than shouting and uses less energy.",
+   "Signal mirror: hold up two fingers in a V toward the aircraft, flash sunlight through the V and sweep it across the target.",
+   "Ground signals in open areas, as large as possible (at least 10 feet): V means 'need assistance', X means 'need medical help', an arrow shows your direction of travel.",
+   "Make yourself visible: bright clothing, open areas, smoke by day (green branches on a fire), fire or light at night.",
+   "Stay with your vehicle if stranded. It is easier to spot than a person."
+  ],
+  "warn":["Call 911 first if you have any phone signal. A text may get through when a call will not."]},
+
+ {"id":"wx-tornado","cat":"wx","title":"Tornado",
+  "need":["NOAA Weather Radio","Helmets for each person","Sturdy shoes","Flashlight"],
+  "steps":[
+   "Go to the lowest floor, in a small interior room away from windows (bathroom, closet, hallway), or a storm shelter or basement.",
+   "Get under something sturdy. Cover your head and neck with your arms, blankets or helmets.",
+   "Mobile homes are not safe. Go to a sturdy building or shelter.",
+   "In a car with no shelter nearby: stay buckled, keep your head below the windows and cover it; or lie in a low area away from the car, covering your head.",
+   "Do not shelter under highway overpasses."
+  ],
+  "warn":["A tornado warning means take shelter now."]},
+
+ {"id":"wx-flood","cat":"wx","title":"Flood",
+  "need":["Go-bag","Life jackets if near water","Waterproof bags for documents"],
+  "steps":[
+   "Move to higher ground immediately when told or when water rises.",
+   "Turn around, don't drown: never walk, swim or drive through floodwater.",
+   "Just 6 inches of moving water can knock you down, and 1 foot of moving water can sweep a vehicle away.",
+   "If trapped in a building, go to the highest level. Go on the roof only if necessary, and signal for help.",
+   "Stay away from downed power lines and electrical equipment in water.",
+   "After a flood, assume floodwater is contaminated. Wash hands after contact."
+  ],
+  "warn":["Do not use electrical appliances that got wet until checked by an electrician."]},
+
+ {"id":"wx-quake","cat":"wx","title":"Earthquake",
+  "need":["Sturdy shoes by the bed","Flashlight","Wrench to shut off gas"],
+  "steps":[
+   "Drop to your hands and knees. Cover your head and neck under a sturdy table or against an interior wall. Hold on until shaking stops.",
+   "Stay inside. Do not run outside or stand in a doorway.",
+   "In bed: stay there and cover your head with a pillow.",
+   "Outdoors: move away from buildings, power lines and trees, then drop, cover and hold on.",
+   "After shaking: expect aftershocks. Check for injuries, gas leaks and damage.",
+   "If you smell gas, leave the building, then shut off the gas at the meter if you can do so safely. Only the gas company should turn it back on."
+  ],
+  "warn":["Near the coast, move to high ground right after a strong quake: a tsunami may follow."]},
+
+ {"id":"wx-hurricane","cat":"wx","title":"Hurricane and winter storm",
+  "need":["Supplies for 2 weeks","Plywood or shutters","Full gas tank","Snow shovel, rock salt"],
+  "steps":[
+   "Know your evacuation zone and route. Leave when told to evacuate.",
+   "Before a hurricane: secure or bring in outdoor items, cover windows, fill your car's gas tank, charge devices.",
+   "During a hurricane, stay inside away from windows. The calm 'eye' passing over does not mean the storm is over.",
+   "Winter storm: stay indoors and off roads. If you must drive, keep a winter kit in the car.",
+   "Stuck in a car in snow: stay with the car, keep the exhaust pipe clear of snow, run the engine and heater about 10 minutes each hour, and crack a window slightly.",
+   "Shovel snow slowly. It is heavy work that can cause heart attacks."
+  ],
+  "warn":["A snow-blocked exhaust pipe can fill a car with carbon monoxide."]},
+
+ {"id":"wx-fire","cat":"wx","title":"Wildfire",
+  "need":["N95 masks","Go-bag","Full gas tank"],
+  "steps":[
+   "Sign up for local emergency alerts. Leave immediately when told to evacuate.",
+   "Keep a go-bag and car ready. Park facing the way out.",
+   "Wear N95 masks to reduce smoke exposure. Stay indoors with windows closed when smoke is heavy.",
+   "If trapped in a car: park away from vegetation, close windows and vents, cover yourself with a wool blanket, and lie on the floor.",
+   "If trapped on foot: go to an area with little fuel (a road, rock area, or body of water), lie face down and cover your body."
+  ],
+  "warn":["Fire can move faster than you can run, especially uphill."]},
+
+ {"id":"wx-lightning","cat":"wx","title":"Lightning and extreme heat",
+  "need":["Water","Shade"],
+  "steps":[
+   "When thunder roars, go indoors. A building with plumbing and wiring or a hard-topped car is safe; tents and open shelters are not.",
+   "Wait 30 minutes after the last thunder before going back outside.",
+   "If caught outdoors: avoid open fields, hilltops, water and tall lone trees. Keep moving toward shelter.",
+   "Extreme heat: find air conditioning (library, cooling center) if possible, drink water, avoid strenuous activity.",
+   "Lightning victims carry no electric charge. Call 911 and start CPR if needed."
+  ],
+  "warn":["Do not lie flat on the ground during lightning. It does not make you safe."]},
+
+ {"id":"sec-sanit","cat":"sec","title":"Sanitation when toilets don't work",
+  "need":["Two 5-gallon buckets with lids","Heavy-duty trash bags","Kitty litter, sawdust or bleach","Toilet paper","Hand sanitizer, soap"],
+  "steps":[
+   "If water service fails, do not flush. Shut off the water to the toilet if sewer lines may be damaged.",
+   "Line a bucket (or the empty toilet bowl) with a heavy trash bag. Use it as a toilet.",
+   "Cover waste each time with kitty litter, sawdust or dirt to reduce odor.",
+   "When a bag is about half full, tie it, double-bag it, and store it in a covered container away from people and water sources until it can be disposed of.",
+   "Wash hands with soap and treated water after using the toilet and before food. Use sanitizer if water is short.",
+   "Keep trash in sealed bags and containers to keep pests away."
+  ],
+  "warn":["Do not mix bleach with ammonia or other cleaners: it makes toxic gas."]},
+
+ {"id":"sec-home","cat":"sec","title":"Home security and evacuation plan",
+  "need":["Flashlights","Fire extinguisher","Copies of documents","Cash","Go-bags"],
+  "steps":[
+   "Keep doors locked and stay aware. Do not advertise your supplies.",
+   "Agree on a family plan: two meeting places (near home and outside the neighborhood) and an out-of-area contact.",
+   "Know two ways out of every room and two routes out of town.",
+   "Keep a go-bag for each person by the door.",
+   "Keep copies of IDs, insurance, deeds, medical info and contacts in a waterproof bag.",
+   "Work with trusted neighbors: share information, check on each other.",
+   "Practice the plan once a year with everyone in the household."
+  ],
+  "warn":["If someone threatens you, your safety comes before property. Leave and call 911 when you can."]}
+],
+"quick": [
+ ["Emergency","Call 911 (US). Text 911 where supported if calling fails."],
+ ["Rule of 3s","About 3 minutes without air, 3 hours without shelter in harsh weather, 3 days without water, 3 weeks without food."],
+ ["Distress","3 of anything: 3 whistle blasts, 3 fires, 3 flashes. SOS: · · · — — — · · ·"],
+ ["Ground signals","V = need help. X = need medical help. Arrow = direction we went."],
+ ["Water","1 gallon per person per day. Boil 1 minute (3 above 6,500 ft) or 8 drops 6% bleach per gallon, wait 30 min."],
+ ["CO poisoning","Headache, dizziness, nausea, confusion. Get to fresh air, call 911."],
+ ["Food","Fridge ~4 hours, full freezer ~48 hours. Toss perishables above 40°F for 2+ hours."],
+ ["CPR","Hard and fast in the center of the chest, 2 inches deep, 100–120 per minute."],
+ ["Bleeding","Firm direct pressure. Tourniquet 2–3 inches above wound on a limb if pressure fails."],
+ ["Poison Control (US)","1-800-222-1222"]
+],
+"sources": "Based on public guidance from Ready.gov/FEMA, American Red Cross, CDC, USDA/FoodSafety.gov, National Weather Service, American Heart Association and the US Army survival manual (FM 21-76). This guide does not replace emergency services, medical care or official instructions. Take a first aid and CPR class."
+}

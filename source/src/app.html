@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Survival guide</title>
+<meta name="claude:search" content="An offline-style survival handbook with step-by-step guides for power outages, water, food, fire, shelter, first aid, navigation, signaling and natural disasters. It includes a household supply checklist that scales quantities to the number of people and days, shows what is missing, and saves your counts. Dark field-manual look with orange safety accents, search, bookmarks and a red night-light mode.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Survival">
+<meta name="theme-color" content="#15191c">
+<!--PWA-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe9da,#121416);--card:light-dark(#fffdf7,#1c2024);--ink:light-dark(#15191c,#ece6d6);--mute:light-dark(#5a5f63,#a4a69f);--line:light-dark(#d6cfbd,#2c3237);--acc:#ff6a13;--accink:light-dark(#b23f00,#ff8a45);--ok:light-dark(#1f7a3d,#5fcf83);--bad:light-dark(#b3261e,#ff7b72);--hd:#15191c;--hdink:#ece6d6;--fs:17px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root.red{color-scheme:dark;--bg:#000;--card:#120000;--ink:#ff4a3a;--mute:#b3332a;--line:#3a0a06;--acc:#ff2a1a;--accink:#ff6a5a;--ok:#ff6a5a;--bad:#ff2a1a;--hd:#000;--hdink:#ff4a3a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.55 Barlow,system-ui,-apple-system,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;line-height:1.05;margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 14px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+input{font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 12px}
+a{color:var(--accink)}
+header{position:sticky;top:0;z-index:5;background:var(--hd);color:var(--hdink);padding:max(10px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+.top{display:flex;align-items:center;gap:10px;max-width:1000px;margin:auto}
+.top h1{font-size:30px;flex:1;letter-spacing:.2px}.top h1 b{color:var(--acc)}
+.top button{background:transparent;border-color:#3a4147;color:var(--hdink);padding:0 10px;font-weight:600}
+nav{display:flex;max-width:1000px;margin:6px auto 0;overflow-x:auto}
+nav a{flex:1;text-align:center;color:var(--hdink);text-decoration:none;padding:10px 4px 12px;font-weight:600;border-bottom:4px solid transparent;white-space:nowrap;opacity:.8}
+nav a.on{border-color:var(--acc);opacity:1}
+main{max-width:1000px;margin:auto;padding:16px max(16px,env(safe-area-inset-left)) calc(40px + env(safe-area-inset-bottom))}
+.ready{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;background:var(--hd);color:var(--hdink);border-radius:16px;padding:18px;margin-bottom:18px;text-decoration:none}
+.ready .pct{font:700 56px/1 "Barlow Condensed",sans-serif;color:var(--acc)}
+.bar{height:12px;border-radius:6px;background:#30373d;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--acc)}
+.search{width:100%;margin-bottom:14px}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:22px}
+.cats button{text-align:left;font-weight:600;padding:12px;min-height:58px}
+.cats button.on{background:var(--acc);color:#15191c;border-color:var(--acc)}
+.list{display:grid;gap:10px}
+.gi{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);text-decoration:none}
+.gi h3{font-size:22px}.gi span{color:var(--mute);font-size:14px}
+.sec h2{font-size:26px;margin:22px 0 10px}
+.guide h2{font-size:38px;margin:6px 0 4px}
+.guide .back{margin-bottom:8px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0}
+.box h3{font-size:20px;margin-bottom:4px}.box ul{margin:0;padding-left:20px}
+.warn{border:2px solid var(--bad)}.warn h3{color:var(--bad)}
+ol.steps{padding:0;margin:14px 0;list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+ol.steps li::before{content:counter(s);font:700 22px/40px "Barlow Condensed",sans-serif;background:var(--acc);color:#15191c;border-radius:50%;width:40px;height:40px;text-align:center}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;border-radius:0;min-width:56px}.seg button.on{background:var(--acc);color:#15191c;font-weight:700}
+.ctl{display:grid;gap:12px;margin-bottom:16px}
+.ctl label{font-weight:600;min-width:72px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--bad);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.item.ok{border-left-color:var(--ok)}
+.item b{font-weight:600}.item small{display:block;color:var(--mute);font-size:14px}
+.st{font-size:14px;font-weight:700;color:var(--bad)}.item.ok .st{color:var(--ok)}
+.step{display:flex;align-items:center;gap:4px}
+.step button{width:44px;padding:0;font-size:22px;font-weight:700}
+.step input{width:64px;text-align:center;padding:0 4px}
+.tick{width:100px;font-weight:700}.item.ok .tick{background:var(--ok);color:var(--card);border-color:var(--ok)}
+.empty{padding:24px;text-align:center;color:var(--mute)}
+.quick{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.quick div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.quick b{display:block;font:700 20px/1.1 "Barlow Condensed",sans-serif;color:var(--accink);margin-bottom:4px}
+.big911{background:var(--bad);color:#fff;border-radius:16px;padding:18px;font:700 34px/1.1 "Barlow Condensed",sans-serif;margin-bottom:14px}
+.note{color:var(--mute);font-size:14px;margin-top:24px}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600;display:none}
+.add{display:grid;grid-template-columns:minmax(0,1fr) 80px auto;gap:8px;margin-top:10px}
+.x{width:44px;padding:0;color:var(--bad)}
+@media(max-width:520px){nav a{font-size:15px}.top h1{font-size:24px}.ready .pct{font-size:44px}.item{grid-template-columns:minmax(0,1fr)}.guide h2{font-size:30px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+@media print{header,.back,.search,.cats,.noprint{display:none!important}body{background:#fff;color:#000}.box,.gi,.item{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>Survival <b>guide</b></h1>
+    <button id="tsm" aria-label="Smaller text">A−</button>
+    <button id="tlg" aria-label="Larger text">A+</button>
+    <button id="night" aria-pressed="false" aria-label="Red night light">Red light</button>
+  </div>
+  <nav>
+    <a href="#guides" data-v="guides">Guides</a>
+    <a href="#checklist" data-v="checklist">Checklist</a>
+    <a href="#saved" data-v="saved">Saved</a>
+    <a href="#emergency" data-v="emergency">Emergency</a>
+  </nav>
+</header>
+<main id="main"><p>Loading guides…</p></main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>/*CHECKLIST*/</script>
+<script>var G=/*GUIDES*/;</script>
+<script>
+{
+const $=s=>document.querySelector(s), main=$('#main');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const catName=id=>(G.cats.find(c=>c.id===id)||{}).name||'';
+const KEY='survival-v1';
+let S={people:4,days:14,have:{},custom:[],saved:[],fs:17,red:false,cat:'',q:'',missing:false};
+let db=null, docRef=null, saveT=null;
+
+function load(){try{const v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&typeof v==='object')merge(v)}catch(e){}}
+function merge(v){
+  if([2,3,4].includes(v.people))S.people=v.people;
+  if([3,14,30].includes(v.days))S.days=v.days;
+  if(v.have&&typeof v.have==='object')S.have=Object.assign({},v.have);
+  if(Array.isArray(v.custom))S.custom=v.custom.filter(c=>c&&c.id&&c.name).map(c=>({id:String(c.id),name:String(c.name),qty:Math.max(1,Number(c.qty)||1)}));
+  if(Array.isArray(v.saved))S.saved=v.saved.filter(x=>typeof x==='string');
+  if(v.fs>=14&&v.fs<=24)S.fs=v.fs;
+  S.red=!!v.red;
+}
+function persisted(){return{people:S.people,days:S.days,have:S.have,custom:S.custom,saved:S.saved,fs:S.fs,red:S.red}}
+function save(){
+  try{localStorage.setItem(KEY,JSON.stringify(persisted()))}catch(e){}
+  if(docRef){clearTimeout(saveT);saveT=setTimeout(()=>docRef.set(persisted()).catch(()=>{}),600)}
+}
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2200)}
+
+function allItems(){return ITEMS.concat(S.custom.map(c=>({id:c.id,cat:-1,name:c.name,per:'h',qty:c.qty,scale:'',unit:'',note:'Your item',custom:true})))}
+function apply(){document.documentElement.classList.toggle('red',S.red);document.documentElement.style.setProperty('--fs',S.fs+'px');$('#night').setAttribute('aria-pressed',S.red)}
+
+function readyBand(){
+  const s=summary(allItems(),S.have,S.people,S.days);
+  return `<a class="ready noprint" href="#checklist"><div class="pct">${s.pct}%</div><div><b>Supplies ready for ${S.people} people, ${S.days} days</b><div>${s.ready} of ${s.total} items. Tap to check your list.</div><div class="bar"><i style="width:${s.pct}%"></i></div></div></a>`;
+}
+function gItem(g){return `<a class="gi" href="#${g.id}"><h3>${esc(g.title)}</h3><span>${esc(catName(g.cat))} · ${g.steps.length} steps</span></a>`}
+
+function viewGuides(){
+  const q=S.q.trim().toLowerCase();
+  let list=G.guides;
+  if(q)list=list.filter(g=>[g.title,catName(g.cat)].concat(g.steps,g.need,g.warn).join(' ').toLowerCase().includes(q));
+  else if(S.cat)list=list.filter(g=>g.cat===S.cat);
+  main.innerHTML=readyBand()+
+   `<input class="search" id="q" type="search" placeholder="Search: water, bleach, CPR, generator…" aria-label="Search guides" value="${esc(S.q)}">`+
+   `<div class="cats">${[{id:'',name:'All guides'}].concat(G.cats).map(c=>`<button data-c="${c.id}" class="${S.cat===c.id&&!q?'on':''}">${esc(c.name)}</button>`).join('')}</div>`+
+   `<div class="list" id="gl">${list.length?list.map(gItem).join(''):`<div class="empty">No results for “${esc(S.q)}”.</div>`}</div>`+
+   `<p class="note">${esc(G.sources)}</p>`;
+  const qi=$('#q');qi.oninput=()=>{S.q=qi.value;const p=qi.selectionStart;viewGuides();const n=$('#q');n.focus();n.setSelectionRange(p,p)};
+  main.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{S.cat=b.dataset.c;S.q='';viewGuides()});
+}
+
+function viewGuide(g){
+  const saved=S.saved.includes(g.id);
+  main.innerHTML=`<div class="guide"><div class="row back"><button id="bk">← All guides</button><button id="sv" aria-pressed="${saved}">${saved?'★ Saved':'☆ Save'}</button></div>
+   <span style="color:var(--mute)">${esc(catName(g.cat))}</span><h2>${esc(g.title)}</h2>
+   ${g.warn.length?`<div class="box warn"><h3>Warnings</h3><ul>${g.warn.map(w=>`<li>${esc(w)}</li>`).join('')}</ul></div>`:''}
+   <ol class="steps">${g.steps.map(s=>`<li><div>${esc(s)}</div></li>`).join('')}</ol>
+   <div class="box"><h3>What you need</h3><ul>${g.need.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>
+   <p class="note">${esc(G.sources)}</p></div>`;
+  $('#bk').onclick=()=>{location.hash='guides'};
+  $('#sv').onclick=()=>{S.saved=saved?S.saved.filter(x=>x!==g.id):S.saved.concat(g.id);save();viewGuide(g);toast(saved?'Removed from saved':'Saved')};
+  scrollTo(0,0);
+}
+
+function viewSaved(){
+  const list=G.guides.filter(g=>S.saved.includes(g.id));
+  main.innerHTML=`<div class="sec"><h2>Saved guides</h2></div><div class="list">${list.length?list.map(gItem).join(''):'<div class="empty">Nothing saved yet. Open a guide and tap ☆ Save.</div>'}</div>`;
+}
+
+function viewEmergency(){
+  main.innerHTML=`<div class="big911">Life-threatening emergency: call 911</div>
+   <div class="quick">${G.quick.map(q=>`<div><b>${esc(q[0])}</b>${esc(q[1])}</div>`).join('')}</div>
+   <div class="sec"><h2>Household info</h2></div>
+   <div class="box"><p style="margin:0">Out-of-area contact: ____________________<br>Meeting place near home: ____________________<br>Meeting place outside the neighborhood: ____________________<br>Doctor / pharmacy: ____________________</p><p class="note" style="margin-top:8px">Write these on the printed PDF copy, which works when your phone is dead.</p></div>`;
+}
+
+function itemRow(i){
+  const st=status(i,S.have[i.id],S.people,S.days), u=i.unit?' '+esc(i.unit):'';
+  const label=st.ok?'Ready':(st.need===1?'Missing':`Short ${st.short}${u}`);
+  const ctl=st.need===1&&!i.unit?`<button class="tick" data-t="${esc(i.id)}" aria-pressed="${st.ok}">${st.ok?'✓ Have':'Have it?'}</button>`
+   :`<div class="step"><button data-d="${esc(i.id)}" aria-label="Less ${esc(i.name)}">−</button><input id="h-${esc(i.id)}" inputmode="decimal" data-i="${esc(i.id)}" value="${st.have}" aria-label="How many ${esc(i.name)} you have"><button data-u="${esc(i.id)}" aria-label="More ${esc(i.name)}">+</button></div>`;
+  return `<div class="item ${st.ok?'ok':''}" id="r-${esc(i.id)}"><div><b>${esc(i.name)}</b><small>Need ${st.need}${u}${i.note?' · '+esc(i.note):''}</small><span class="st">${label}</span></div><div class="row">${ctl}${i.custom?`<button class="x" data-x="${esc(i.id)}" aria-label="Remove ${esc(i.name)}">✕</button>`:''}</div></div>`;
+}
+
+function viewChecklist(){
+  const items=allItems(), s=summary(items,S.have,S.people,S.days);
+  const groups=CHECK_CATS.map((n,ci)=>[n,items.filter(i=>i.cat===ci)]).concat([['Your items',items.filter(i=>i.cat===-1)]]);
+  let body='';
+  groups.forEach(([n,its])=>{
+    const shown=S.missing?its.filter(i=>!status(i,S.have[i.id],S.people,S.days).ok):its;
+    if(shown.length||(n==='Your items'&&!S.missing))body+=`<div class="sec"><h2>${esc(n)}</h2></div>${shown.map(itemRow).join('')}`;
+  });
+  if(S.missing&&s.ready===s.total)body=`<div class="empty">All ready. Nothing missing.</div>`;
+  main.innerHTML=`<a class="ready" href="#checklist" aria-current="page"><div class="pct">${s.pct}%</div><div><b>${s.ready} of ${s.total} items ready</b><div>For ${S.people} people, ${S.days} days</div><div class="bar"><i style="width:${s.pct}%"></i></div></div></a>
+   <div class="ctl"><div class="row"><label>People</label><span class="seg">${[2,3,4].map(n=>`<button data-p="${n}" class="${S.people===n?'on':''}">${n}</button>`).join('')}</span></div>
+   <div class="row"><label>Supply for</label><span class="seg">${[[3,'3 days'],[14,'2 weeks'],[30,'30 days']].map(([n,t])=>`<button data-dy="${n}" class="${S.days===n?'on':''}">${t}</button>`).join('')}</span></div>
+   <div class="row"><button id="miss" aria-pressed="${S.missing}">${S.missing?'Show all items':'Show missing only'}</button><button id="copy">Copy missing list</button></div></div>
+   ${body}
+   <div class="add noprint"><input id="newn" placeholder="Add your own item" aria-label="New item name"><input id="newq" inputmode="numeric" value="1" aria-label="Quantity needed"><button id="addb">Add</button></div>
+   <p class="note">Enter how many you have. Counts are saved on this device${docRef?' and to your Claude account':''}. Check dates on water, food, batteries and medicine every 6 months.</p>`;
+}
+
+function setHave(id,v){v=Math.max(0,Math.round((Number(v)||0)*10)/10);S.have[id]=v;save();refreshRow(id)}
+function refreshRow(id){
+  const i=allItems().find(x=>x.id===id),r=document.getElementById('r-'+id);if(!i||!r)return;
+  const f=document.activeElement&&document.activeElement.id==='h-'+id;
+  if(f){const st=status(i,S.have[id],S.people,S.days);r.classList.toggle('ok',st.ok);r.querySelector('.st').textContent=st.ok?'Ready':`Short ${st.short}${i.unit?' '+i.unit:''}`}
+  else r.outerHTML=itemRow(i);
+  const s=summary(allItems(),S.have,S.people,S.days),rb=main.querySelector('.ready');
+  if(rb){rb.querySelector('.pct').textContent=s.pct+'%';rb.querySelector('b').textContent=`${s.ready} of ${s.total} items ready`;rb.querySelector('.bar i').style.width=s.pct+'%'}
+}
+main.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.p){S.people=+d.p;save();viewChecklist()}
+  else if(d.dy){S.days=+d.dy;save();viewChecklist()}
+  else if(d.t){const i=allItems().find(x=>x.id===d.t);setHave(d.t,status(i,S.have[d.t],S.people,S.days).ok?0:1)}
+  else if(d.u)setHave(d.u,(Number(S.have[d.u])||0)+1)
+  else if(d.d)setHave(d.d,(Number(S.have[d.d])||0)-1)
+  else if(d.x){S.custom=S.custom.filter(c=>c.id!==d.x);delete S.have[d.x];save();viewChecklist()}
+  else if(b.id==='miss'){S.missing=!S.missing;viewChecklist()}
+  else if(b.id==='addb'){const n=$('#newn').value.trim();if(!n)return toast('Type an item name first');S.custom.push({id:'c'+Date.now(),name:n.slice(0,80),qty:Math.max(1,parseInt($('#newq').value)||1)});save();viewChecklist();toast('Added')}
+  else if(b.id==='copy'){
+    const miss=allItems().map(i=>[i,status(i,S.have[i.id],S.people,S.days)]).filter(x=>!x[1].ok);
+    const txt=`Missing supplies (${S.people} people, ${S.days} days):\n`+(miss.length?miss.map(([i,st])=>`- ${i.name}: need ${st.short}${i.unit?' '+i.unit:''} more`).join('\n'):'Nothing missing.');
+    (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast('Missing list copied'),()=>{main.insertAdjacentHTML('beforeend',`<textarea class="box" style="width:100%;min-height:200px">${esc(txt)}</textarea>`);toast('Select and copy the list below')})
+  }
+});
+main.addEventListener('change',e=>{if(e.target.dataset.i){setHave(e.target.dataset.i,e.target.value);const r=document.getElementById('r-'+e.target.dataset.i);const i=allItems().find(x=>x.id===e.target.dataset.i);if(r&&i)r.outerHTML=itemRow(i)}});
+main.addEventListener('input',e=>{if(e.target.dataset.i){S.have[e.target.dataset.i]=Math.max(0,Number(e.target.value)||0);save();refreshRow(e.target.dataset.i)}});
+
+function route(){
+  const h=location.hash.slice(1)||'guides', g=G.guides.find(x=>x.id===h);
+  const v=g?'guides':(['guides','checklist','saved','emergency'].includes(h)?h:'guides');
+  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
+  if(g)viewGuide(g);else({guides:viewGuides,checklist:viewChecklist,saved:viewSaved,emergency:viewEmergency})[v]();
+}
+$('#night').onclick=()=>{S.red=!S.red;apply();save()};
+$('#tsm').onclick=()=>{S.fs=Math.max(14,S.fs-1);apply();save()};
+$('#tlg').onclick=()=>{S.fs=Math.min(24,S.fs+1);apply();save()};
+addEventListener('hashchange',route);
+addEventListener('claude:export',e=>e.detail.setRows('#main',allItems().map(i=>{const st=status(i,S.have[i.id],S.people,S.days);return{Item:i.name,Need:st.need+(i.unit?' '+i.unit:''),Have:st.have,Status:st.ok?'Ready':'Short '+st.short}})));
+
+load();
+const hot=window.claude&&window.claude.hot;
+if(hot&&hot.data&&hot.data.S)merge(hot.data.S);
+if(hot&&hot.snapshot)hot.snapshot(()=>({S:persisted()}));
+apply();route();
+
+// Cloud save (Claude account) when available; localStorage works without it.
+(async()=>{try{
+  if(!window.claude||!claude.use)return;
+  const [d,u]=await Promise.all([claude.use('db'),claude.use('user')]);
+  if(!d||!u)return;const id=await u.id();if(!id)return;
+  db=d;const ref=db.doc('data/users/'+id+'/state');
+  const snap=await ref.get();
+  if(snap.exists){merge(snap.data());try{localStorage.setItem(KEY,JSON.stringify(persisted()))}catch(e){}}
+  docRef=ref;
+  if(!snap.exists&&!(snap.metadata&&snap.metadata.fromCache)&&Object.keys(S.have).length)ref.set(persisted()).catch(()=>{});
+  apply();if(!main.contains(document.activeElement))route();
+}catch(e){}})();
+}
+</script>
+<!--SW-->
+</body>
+</html>

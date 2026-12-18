@@ -1,0 +1,15 @@
+{
+ "name": "Survival guide",
+ "short_name": "Survival",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#15191c",
+ "theme_color": "#15191c",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
